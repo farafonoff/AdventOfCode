@@ -50,7 +50,7 @@ function incHM(tab: HM<unknown, number>, key: unknown, inc: number, dv = 0) {
   let ov = tab.get(key) || dv;
   tab.set(key, ov + inc);
 }
-let DEBUG = true;
+let DEBUG = false;
 
 function dbg(expression: any, message: string = ""): any {
   if (!DEBUG) {
@@ -72,9 +72,23 @@ var contents = fs
   .readFileSync(infile, "utf8")
   .split("\n")
   .map((s) => s.trim())
-  .filter((s) => s.length > 0);
+  .filter((s) => s.length > 0)
+  .map(s => Number(s));
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.split(/[ \t]/).map(Number));
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.match(/(\d+)-(\d+) (\w): (\w+)/)); // [orig, g1, g2 ...] = content
+const bins = new HM<number,number>();
 contents.forEach((line) => {
-  console.log(line);
+  bins.set(line, (bins.get(line)??0) + 1);
 });
+const entries = [...bins.entries()];
+const sorted = _.sortBy(entries,(ar) => ar[1]);
+dbg(entries);
+dbg(sorted);
+const top3 = sorted.slice(-3);
+dbg(top3);
+const bot3 = sorted.slice(0, 3);
+dbg(bot3);
+const ans1 = top3.reduce((pv, cv) => pv*cv[0], 1);
+const ans2 = bot3.reduce((pv, cv) => pv*cv[0], 1);
+answer(1, ans1);
+answer(2, ans2);
