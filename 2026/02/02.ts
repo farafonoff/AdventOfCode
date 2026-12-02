@@ -75,6 +75,55 @@ var contents = fs
   .filter((s) => s.length > 0);
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.split(/[ \t]/).map(Number));
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.match(/(\d+)-(\d+) (\w): (\w+)/)); // [orig, g1, g2 ...] = content
+const loop = "roygbv";
+const ll = loop.length;
+function solve1(prg: string[]) {
+  let lpos = 0;
+  let ipos = 0;
+  prg.forEach(pp => {
+    const npos = loop.indexOf(pp);
+    //dbg([pp, npos])
+    if (npos <= ipos) {
+      ++lpos;
+      ipos = npos;
+    } else {
+      ipos = npos;
+    }
+    //dbg([ipos, lpos])
+  })
+  return lpos*ll+ipos;
+}
+function solve2(prg: string[]) {
+  const countz = new HM<string, number>();
+  let tl = prg.length;
+  prg.forEach(pp => {
+    countz.set(pp, (countz.get(pp) || 0) + 1);
+  })
+  let tp: string[] = [];
+  for(let i=0;i<tl;++i) {
+    let maxl = 0;
+    let maxc = '';
+    const emap = countz.entries().map(ee => {
+      if (ee[1] > 0) {
+        let ep = [...tp, ee[0]];
+        let ss = solve1(ep);
+        if (ss > maxl) {
+          maxl = ss; maxc = ee[0];
+        }
+        return [ee[0], ss]
+      }
+      return null;
+    })
+    tp = [...tp, maxc];
+    countz.set(maxc, (countz.get(maxc) || 0) - 1);
+  }
+  return solve1(tp);
+}
 contents.forEach((line) => {
-  console.log(line);
+  const charz = line.split('');
+  dbg(charz);
+  const ans1 = solve1(charz);
+  answer(1, ans1);
+  const ans2 = solve2(charz);
+  answer(2, ans2);
 });
