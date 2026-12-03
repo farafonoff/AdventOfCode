@@ -75,6 +75,49 @@ var contents = fs
   .filter((s) => s.length > 0);
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.split(/[ \t]/).map(Number));
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.match(/(\d+)-(\d+) (\w): (\w+)/)); // [orig, g1, g2 ...] = content
-contents.forEach((line) => {
-  console.log(line);
+const map: string[][] = [];
+const trees = new HM<[number,number], number>();
+contents.forEach((line, row) => {
+  const ll = line.split('');
+  map.push(ll);
+  ll.forEach((lc, col) => {
+    if (lc === '#') {
+      trees.set([row, col], 1)
+    }
+  })
 });
+function findSquaresOfSize(ss: number) {
+  let ans=0;
+  trees.keys().forEach((treec) => {
+    const [row, col] = treec;
+    if (trees.has([row+ss, col]) && trees.has([row, col+ss]) && trees.has([row+ss, col+ss])) {
+      ans++;
+    }
+  })
+  return ans;
+}
+function sweepSquaresOfSize(ss: number) {
+  let ans = 0;
+  for (let ra = 0; ra < ss; ++ra) {
+    let rb = ss - ra;
+    trees.keys().forEach((treec) => {
+      const [row, col] = treec;
+      if (
+        trees.has([row + rb, col + ra]) &&
+        trees.has([row + ra, col - rb]) &&
+        trees.has([row + ra + rb, col + ra - rb])
+      ) {
+        ans++;
+      }
+    });
+  }
+  return ans;
+}
+let ans1 = 0;
+let ans2 = 0;
+for(let i=1;i<map.length;++i) {
+  ans1 += findSquaresOfSize(i);
+  ans2 += sweepSquaresOfSize(i);
+}
+answer(1, ans1);
+answer(2, ans2);
