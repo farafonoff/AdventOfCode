@@ -50,7 +50,7 @@ function incHM(tab: HM<unknown, number>, key: unknown, inc: number, dv = 0) {
   let ov = tab.get(key) || dv;
   tab.set(key, ov + inc);
 }
-let DEBUG = true;
+let DEBUG = false;
 
 function dbg(expression: any, message: string = ""): any {
   if (!DEBUG) {
@@ -75,6 +75,41 @@ var contents = fs
   .filter((s) => s.length > 0);
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.split(/[ \t]/).map(Number));
 //var contents = fs.readFileSync(infile, 'utf8').split("\n").map(s => s.trim()).filter(s => s.length > 0).map(s => s.match(/(\d+)-(\d+) (\w): (\w+)/)); // [orig, g1, g2 ...] = content
+function maskMatch(mask: string[], tail: string[]) {
+  let mismatch = 0;
+  const amask = [...mask];
+  tail.forEach((ch, idx) => {
+    let maskIdx = idx%mask.length;
+    let mc = amask[maskIdx];
+    if (mc === '?' && ch !== '?') {
+      amask[maskIdx] = ch;
+    }
+    if (ch === mc || ch === '?' || mc === '?') {
+    } else {
+      ++mismatch;
+    }
+  })
+  return mismatch;
+}
+function solve1(line: string) {
+  let charz = line.split('')
+  for(let shortezd = 1; shortezd < charz.length; ++shortezd) {
+    let ss = charz.slice(0, shortezd);
+    let mismatch = maskMatch(ss, charz);
+    if (mismatch === 0) {
+      return shortezd;
+    }
+  }
+  return charz.length;
+}
+let ans1 = 0;
 contents.forEach((line) => {
-  console.log(line);
+  let pa = solve1(line);
+  dbg(pa, line);
+  ans1 += pa;
 });
+answer(1, ans1);
+let p2 = contents.join('');
+let ans2 = solve1(p2);
+dbg(ans2, p2)
+answer(2, ans2);
