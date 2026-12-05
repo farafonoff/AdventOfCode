@@ -2,7 +2,7 @@
     "compilerOptions": {
         "allowSyntheticDefaultImports": true,
         "esModuleInterop": true,
-        "lib": ["ES2020"],
+        "lib": ["esnext"],
         "module": "nodenext",
         "moduleResolution": "nodenext",
         "target": "esnext"
