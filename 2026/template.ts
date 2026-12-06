@@ -3,7 +3,8 @@ import HM from "hashmap";
 import md5 from "js-md5";
 import PQ from "js-priority-queue";
 import _ from "lodash";
-const infile = process.argv[2] || "input";
+const infile: string = process.argv[2] || "input";
+const isTest = infile.includes("test'")
 
 function cached<T extends Function>(fn: T): T {
   const cache = new HM();
