@@ -3,6 +3,7 @@ import HM from "hashmap";
 import md5 from "js-md5";
 import PQ from "js-priority-queue";
 import _ from "lodash";
+import { start } from "repl";
 const infile: string = process.argv[2] || "input";
 
 function cached<T extends Function>(fn: T): T {
@@ -232,3 +233,78 @@ function orientSide(cang1: [number, number][], cang2: [number, number][], ddd: n
 dbg([pos1, pos2, pos3, pos4]);
 const cangt = findPosition(target, [angle1[0], rangles[0][0], angle3![0]], [pos1, pos2, pos3])
 answer(2, cangt[0].join(','))
+
+let xgrid: number[][] = [];
+let mydirs = [
+  down, right, up, left
+]
+function unroll(startId: number) {
+  let di = -1;
+  let prev: number = -1;
+  let curr = startId;
+  let [x, y] = [0, 0];
+  _.set(xgrid, [x, y], startId)
+  while (true) {
+    dbg(curr, 'curr')
+    let nextS = fullMap.get(curr)!;
+    dbg(nextS);
+    let nextId = [...nextS].filter(ns => {
+      const connz = fullMap.get(ns)!.size;
+      return connz < 4 && ns !== prev;
+    })[0]
+    dbg(nextId);
+    if (fullMap.get(curr)!.size === 2) {
+      di = (di + 1) % 4
+    }
+    [x, y] = mydirs[di]([x, y])    
+    _.set(xgrid, [x, y], nextId);
+    if (nextId === startId) {
+      break;
+    }
+    prev = curr;
+    curr = nextId;
+  }
+}
+unroll(angle1[0]);
+dbg(xgrid);
+let rows = xgrid.length;
+let cols = xgrid[0].length;
+for (let ri = 0; ri < rows; ++ri) {
+  for (let ci = 0; ci < cols; ++ci) {
+    if (xgrid[ri][ci] === undefined) {
+      const cu = xgrid[ri - 1][ci];
+      const cl = xgrid[ri][ci - 1];
+      const cul = xgrid[ri-1][ci-1];
+      dbg([cu, cl])
+      let uc = fullMap.get(cu);
+      let lc = fullMap.get(cl);
+      dbg([uc, lc])
+      const cc = uc?.intersection(lc!);
+      cc?.delete(cul);
+      xgrid[ri][ci] = [...cc!][0];
+    }
+  }
+}
+function find2d(needle: number): [number, number] {
+  let col;
+  let row = xgrid.findIndex(row => {
+    let found = row.findIndex(vl => vl === needle)
+    if (found !== -1) col = found;
+    return found !== -1;
+  })
+  return [row, col!];
+}
+answer(1, xgrid[Math.floor(cols/2)][Math.floor(rows/2)])
+const tpos1 = find2d(1)
+const tpos2 = find2d(2)
+const tpos3 = find2d(3)
+const tpost = find2d(target)
+dbg(xgrid);
+dbg([tpos1, tpos2, tpos3])
+dbg(pins)
+let i1 = (tpos1[0]-tpos2[0])/(pins[0][0]-pins[1][0]);
+let j1 = (tpos1[1]-tpos2[1])/(pins[0][1]-pins[1][1]);
+dbg([i1, j1])
+let ans211 = (tpost[0]-tpos1[0])/i1+pins[0][0];
+let ans212 = (tpost[1]-tpos1[1])/j1+pins[0][1];
+answer(2, [ans211, ans212])
