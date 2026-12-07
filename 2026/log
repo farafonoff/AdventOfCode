@@ -1,0 +1,1477 @@
+
+> andvent-of-code@2026.0.1 start
+> cd ${npm_config_day}; cross-env NODE_OPTIONS='-r ts-node/register' node --stack-size=32000 ${npm_config_day} input
+
+Answer 1: 11866,13526
+0 301
+1 316
+2 320
+3 320
+4 320
+5 320
+6 320
+7 320
+8 320
+9 320
+10 320
+11 320
+12 320
+13 320
+14 320
+15 320
+16 320
+17 320
+18 320
+19 320
+X
+[ [ 'X', 1, 165, 119, 'DWPWBJ' ] ]
+DWPWBJ
+[ [ 'DWPWBJ', 2, 'FCKWMG', 'CF' ], [ 'DWPWBJ', 1, -165, -119, 'X' ] ]
+FCKWMG
+[
+  [ 'FCKWMG', 3, 'CF', 'DWPWBJ' ],
+  [ 'FCKWMG', 3, 'SDFG', 'DJCWS' ],
+  [ 'FCKWMG', 1, -27, 145, 'CK' ]
+]
+CF
+[ [ 'CF', 3, 'FCKWMG', 'DWPWBJ' ], [ 'CF', 1, -27, 145, 'NN' ] ]
+CF loop
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+NN loop
+CK
+[ [ 'CK', 3, 'NN', 'DF' ], [ 'CK', 1, 27, -145, 'FCKWMG' ] ]
+CK loop
+CK loop
+CK [ undefined, undefined ]
+DF
+[
+  [ 'DF', 1, -122, -53, 'BHCVQ' ],
+  [ 'DF', 2, 'MDV', 'BQMKND' ],
+  [ 'DF', 2, 'NN', 'CK' ]
+]
+BHCVQ
+[ [ 'BHCVQ', 1, 122, 53, 'DF' ] ]
+BHCVQ loop
+BHCVQ [ undefined ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+KNNH too deep
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+SGNC too deep
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG too deep
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC too deep
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+DF loop
+DF [ undefined, undefined, undefined ]
+NN [ undefined, undefined ]
+CF [ undefined, undefined ]
+FCKWMG loop
+SDFG
+[ [ 'SDFG', 3, 'FCKWMG', 'DJCWS' ] ]
+SDFG loop
+SDFG [ undefined ]
+DJCWS
+[
+  [ 'DJCWS', 3, 'MCVRKF', 'SGHW' ],
+  [ 'DJCWS', 2, 'FCKWMG', 'SDFG' ],
+  [ 'DJCWS', 3, 'MCVRKF', 'FNFDT' ]
+]
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+SGHW
+[ [ 'SGHW', 1, 158, 222, 'VKMCD' ], [ 'SGHW', 2, 'DJCWS', 'MCVRKF' ] ]
+VKMCD
+[ [ 'VKMCD', 1, -158, -222, 'SGHW' ], [ 'VKMCD', 3, 'BNQ', 'WDD' ] ]
+VKMCD loop
+BNQ
+[ [ 'BNQ', 2, 'RRN', 'JCRGW' ], [ 'BNQ', 3, 'VKMCD', 'WDD' ] ]
+RRN
+[ [ 'RRN', 3, 'JCRGW', 'BNQ' ], [ 'RRN', 1, 160, -116, 'HQQWW' ] ]
+JCRGW
+[
+  [ 'JCRGW', 3, 'RRN', 'BNQ' ],
+  [ 'JCRGW', 1, 29, -82, 'TJW' ],
+  [ 'JCRGW', 1, 160, -116, 'BN' ]
+]
+JCRGW loop
+TJW
+[ [ 'TJW', 1, -29, 82, 'JCRGW' ] ]
+TJW loop
+TJW [ undefined ]
+BN
+[ [ 'BN', 3, 'HQQWW', 'VS' ], [ 'BN', 1, -160, 116, 'JCRGW' ] ]
+BN too deep
+BN loop
+BN [ undefined, undefined ]
+JCRGW [ undefined, undefined, undefined ]
+RRN loop
+HQQWW
+[ [ 'HQQWW', 3, 'BN', 'VS' ], [ 'HQQWW', 1, -160, 116, 'RRN' ] ]
+BN
+[ [ 'BN', 3, 'HQQWW', 'VS' ], [ 'BN', 1, -160, 116, 'JCRGW' ] ]
+BN loop
+BN too deep
+BN [ undefined, undefined ]
+VS
+[ [ 'VS', 2, 'HQQWW', 'BN' ], [ 'VS', 3, 'MWGTF', 'DKVNW' ] ]
+VS loop
+VS too deep
+VS [ undefined, undefined ]
+HQQWW loop
+HQQWW [ undefined, undefined ]
+RRN [ undefined, undefined ]
+JCRGW
+[
+  [ 'JCRGW', 3, 'RRN', 'BNQ' ],
+  [ 'JCRGW', 1, 29, -82, 'TJW' ],
+  [ 'JCRGW', 1, 160, -116, 'BN' ]
+]
+RRN
+[ [ 'RRN', 3, 'JCRGW', 'BNQ' ], [ 'RRN', 1, 160, -116, 'HQQWW' ] ]
+RRN loop
+HQQWW
+[ [ 'HQQWW', 3, 'BN', 'VS' ], [ 'HQQWW', 1, -160, 116, 'RRN' ] ]
+HQQWW too deep
+HQQWW loop
+HQQWW [ undefined, undefined ]
+RRN [ undefined, undefined ]
+JCRGW loop
+TJW
+[ [ 'TJW', 1, -29, 82, 'JCRGW' ] ]
+TJW loop
+TJW [ undefined ]
+BN
+[ [ 'BN', 3, 'HQQWW', 'VS' ], [ 'BN', 1, -160, 116, 'JCRGW' ] ]
+HQQWW
+[ [ 'HQQWW', 3, 'BN', 'VS' ], [ 'HQQWW', 1, -160, 116, 'RRN' ] ]
+HQQWW loop
+HQQWW too deep
+HQQWW [ undefined, undefined ]
+VS
+[ [ 'VS', 2, 'HQQWW', 'BN' ], [ 'VS', 3, 'MWGTF', 'DKVNW' ] ]
+VS too deep
+VS too deep
+VS [ undefined, undefined ]
+BN loop
+BN [ undefined, undefined ]
+JCRGW [ undefined, undefined, undefined ]
+BNQ loop
+BNQ [ undefined, undefined ]
+VKMCD [ undefined, undefined ]
+SGHW loop
+SGHW [ undefined, undefined ]
+DJCWS loop
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+DJCWS [ undefined, undefined, undefined ]
+CK
+[ [ 'CK', 3, 'NN', 'DF' ], [ 'CK', 1, 27, -145, 'FCKWMG' ] ]
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+CF
+[ [ 'CF', 3, 'FCKWMG', 'DWPWBJ' ], [ 'CF', 1, -27, 145, 'NN' ] ]
+CF loop
+CF loop
+CF [ undefined, undefined ]
+NN loop
+NN [ undefined, undefined ]
+DF
+[
+  [ 'DF', 1, -122, -53, 'BHCVQ' ],
+  [ 'DF', 2, 'MDV', 'BQMKND' ],
+  [ 'DF', 2, 'NN', 'CK' ]
+]
+BHCVQ
+[ [ 'BHCVQ', 1, 122, 53, 'DF' ] ]
+BHCVQ loop
+BHCVQ [ undefined ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ loop
+DDJBQ too deep
+DDJBQ [ undefined, undefined ]
+SPGQK
+[ [ 'SPGQK', 2, 'BGJ', 'PPPRF' ], [ 'SPGQK', 2, 'GQTPJ', 'DDJBQ' ] ]
+SPGQK too deep
+SPGQK loop
+SPGQK [ undefined, undefined ]
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ loop
+GQTPJ too deep
+GQTPJ [ undefined, undefined ]
+SPGQK
+[ [ 'SPGQK', 2, 'BGJ', 'PPPRF' ], [ 'SPGQK', 2, 'GQTPJ', 'DDJBQ' ] ]
+SPGQK too deep
+SPGQK too deep
+SPGQK [ undefined, undefined ]
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+WRM
+[ [ 'WRM', 3, 'TCH', 'RFDCVP' ], [ 'WRM', 3, 'SSTDS', 'RFDCVP' ] ]
+WRM loop
+WRM too deep
+WRM [ undefined, undefined ]
+RFDCVP
+[ [ 'RFDCVP', 2, 'WRM', 'TCH' ], [ 'RFDCVP', 2, 'SSTDS', 'WRM' ] ]
+RFDCVP too deep
+RFDCVP too deep
+RFDCVP [ undefined, undefined ]
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+PRQTB
+[ [ 'PRQTB', 2, 'CQ', 'VTH' ], [ 'PRQTB', 1, 85, -61, 'TQSHHB' ] ]
+PRQTB too deep
+PRQTB loop
+PRQTB [ undefined, undefined ]
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT loop
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+PRQTB
+[ [ 'PRQTB', 2, 'CQ', 'VTH' ], [ 'PRQTB', 1, 85, -61, 'TQSHHB' ] ]
+PRQTB too deep
+PRQTB loop
+PRQTB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT loop
+GSQHHT [ undefined, undefined ]
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+GSQHHT loop
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+CF
+[ [ 'CF', 3, 'FCKWMG', 'DWPWBJ' ], [ 'CF', 1, -27, 145, 'NN' ] ]
+CF loop
+CF loop
+CF [ undefined, undefined ]
+NN loop
+NN [ undefined, undefined ]
+DF loop
+DF [ undefined, undefined, undefined ]
+CK loop
+CK [ undefined, undefined ]
+FCKWMG [ undefined, undefined, undefined ]
+CF
+[ [ 'CF', 3, 'FCKWMG', 'DWPWBJ' ], [ 'CF', 1, -27, 145, 'NN' ] ]
+FCKWMG
+[
+  [ 'FCKWMG', 3, 'CF', 'DWPWBJ' ],
+  [ 'FCKWMG', 3, 'SDFG', 'DJCWS' ],
+  [ 'FCKWMG', 1, -27, 145, 'CK' ]
+]
+FCKWMG loop
+SDFG
+[ [ 'SDFG', 3, 'FCKWMG', 'DJCWS' ] ]
+SDFG loop
+SDFG [ undefined ]
+DJCWS
+[
+  [ 'DJCWS', 3, 'MCVRKF', 'SGHW' ],
+  [ 'DJCWS', 2, 'FCKWMG', 'SDFG' ],
+  [ 'DJCWS', 3, 'MCVRKF', 'FNFDT' ]
+]
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+SGHW
+[ [ 'SGHW', 1, 158, 222, 'VKMCD' ], [ 'SGHW', 2, 'DJCWS', 'MCVRKF' ] ]
+VKMCD
+[ [ 'VKMCD', 1, -158, -222, 'SGHW' ], [ 'VKMCD', 3, 'BNQ', 'WDD' ] ]
+VKMCD loop
+BNQ
+[ [ 'BNQ', 2, 'RRN', 'JCRGW' ], [ 'BNQ', 3, 'VKMCD', 'WDD' ] ]
+RRN
+[ [ 'RRN', 3, 'JCRGW', 'BNQ' ], [ 'RRN', 1, 160, -116, 'HQQWW' ] ]
+JCRGW
+[
+  [ 'JCRGW', 3, 'RRN', 'BNQ' ],
+  [ 'JCRGW', 1, 29, -82, 'TJW' ],
+  [ 'JCRGW', 1, 160, -116, 'BN' ]
+]
+JCRGW loop
+JCRGW too deep
+JCRGW too deep
+JCRGW [ undefined, undefined, undefined ]
+RRN loop
+HQQWW
+[ [ 'HQQWW', 3, 'BN', 'VS' ], [ 'HQQWW', 1, -160, 116, 'RRN' ] ]
+HQQWW too deep
+HQQWW loop
+HQQWW [ undefined, undefined ]
+RRN [ undefined, undefined ]
+JCRGW
+[
+  [ 'JCRGW', 3, 'RRN', 'BNQ' ],
+  [ 'JCRGW', 1, 29, -82, 'TJW' ],
+  [ 'JCRGW', 1, 160, -116, 'BN' ]
+]
+RRN
+[ [ 'RRN', 3, 'JCRGW', 'BNQ' ], [ 'RRN', 1, 160, -116, 'HQQWW' ] ]
+RRN loop
+RRN too deep
+RRN [ undefined, undefined ]
+JCRGW loop
+TJW
+[ [ 'TJW', 1, -29, 82, 'JCRGW' ] ]
+TJW loop
+TJW [ undefined ]
+BN
+[ [ 'BN', 3, 'HQQWW', 'VS' ], [ 'BN', 1, -160, 116, 'JCRGW' ] ]
+BN too deep
+BN loop
+BN [ undefined, undefined ]
+JCRGW [ undefined, undefined, undefined ]
+BNQ loop
+BNQ [ undefined, undefined ]
+VKMCD [ undefined, undefined ]
+SGHW loop
+SGHW [ undefined, undefined ]
+DJCWS loop
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+DJCWS [ undefined, undefined, undefined ]
+CK
+[ [ 'CK', 3, 'NN', 'DF' ], [ 'CK', 1, 27, -145, 'FCKWMG' ] ]
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+NN loop
+NN loop
+NN [ undefined, undefined ]
+DF
+[
+  [ 'DF', 1, -122, -53, 'BHCVQ' ],
+  [ 'DF', 2, 'MDV', 'BQMKND' ],
+  [ 'DF', 2, 'NN', 'CK' ]
+]
+BHCVQ
+[ [ 'BHCVQ', 1, 122, 53, 'DF' ] ]
+BHCVQ loop
+BHCVQ [ undefined ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+KNNH too deep
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+SGNC too deep
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG too deep
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC too deep
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+NN loop
+NN loop
+NN [ undefined, undefined ]
+DF loop
+DF [ undefined, undefined, undefined ]
+CK loop
+CK [ undefined, undefined ]
+FCKWMG [ undefined, undefined, undefined ]
+CF loop
+NN
+[ [ 'NN', 1, 27, -145, 'CF' ], [ 'NN', 3, 'CK', 'DF' ] ]
+NN loop
+CK
+[ [ 'CK', 3, 'NN', 'DF' ], [ 'CK', 1, 27, -145, 'FCKWMG' ] ]
+CK loop
+FCKWMG
+[
+  [ 'FCKWMG', 3, 'CF', 'DWPWBJ' ],
+  [ 'FCKWMG', 3, 'SDFG', 'DJCWS' ],
+  [ 'FCKWMG', 1, -27, 145, 'CK' ]
+]
+FCKWMG loop
+SDFG
+[ [ 'SDFG', 3, 'FCKWMG', 'DJCWS' ] ]
+SDFG loop
+SDFG [ undefined ]
+DJCWS
+[
+  [ 'DJCWS', 3, 'MCVRKF', 'SGHW' ],
+  [ 'DJCWS', 2, 'FCKWMG', 'SDFG' ],
+  [ 'DJCWS', 3, 'MCVRKF', 'FNFDT' ]
+]
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+SGHW
+[ [ 'SGHW', 1, 158, 222, 'VKMCD' ], [ 'SGHW', 2, 'DJCWS', 'MCVRKF' ] ]
+VKMCD
+[ [ 'VKMCD', 1, -158, -222, 'SGHW' ], [ 'VKMCD', 3, 'BNQ', 'WDD' ] ]
+VKMCD loop
+BNQ
+[ [ 'BNQ', 2, 'RRN', 'JCRGW' ], [ 'BNQ', 3, 'VKMCD', 'WDD' ] ]
+BNQ too deep
+BNQ loop
+BNQ [ undefined, undefined ]
+VKMCD [ undefined, undefined ]
+SGHW loop
+SGHW [ undefined, undefined ]
+DJCWS loop
+MCVRKF
+[ [ 'MCVRKF', 3, 'DJCWS', 'SGHW' ], [ 'MCVRKF', 3, 'DJCWS', 'FNFDT' ] ]
+MCVRKF loop
+MCVRKF loop
+MCVRKF [ undefined, undefined ]
+DJCWS [ undefined, undefined, undefined ]
+FCKWMG loop
+FCKWMG [ undefined, undefined, undefined ]
+CK [ undefined, undefined ]
+DF
+[
+  [ 'DF', 1, -122, -53, 'BHCVQ' ],
+  [ 'DF', 2, 'MDV', 'BQMKND' ],
+  [ 'DF', 2, 'NN', 'CK' ]
+]
+BHCVQ
+[ [ 'BHCVQ', 1, 122, 53, 'DF' ] ]
+BHCVQ loop
+BHCVQ [ undefined ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+MSHC too deep
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ loop
+DDJBQ too deep
+DDJBQ [ undefined, undefined ]
+SPGQK
+[ [ 'SPGQK', 2, 'BGJ', 'PPPRF' ], [ 'SPGQK', 2, 'GQTPJ', 'DDJBQ' ] ]
+SPGQK too deep
+SPGQK loop
+SPGQK [ undefined, undefined ]
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ loop
+GQTPJ too deep
+GQTPJ [ undefined, undefined ]
+SPGQK
+[ [ 'SPGQK', 2, 'BGJ', 'PPPRF' ], [ 'SPGQK', 2, 'GQTPJ', 'DDJBQ' ] ]
+SPGQK too deep
+SPGQK too deep
+SPGQK [ undefined, undefined ]
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND
+[ [ 'BQMKND', 3, 'MDV', 'DF' ], [ 'BQMKND', 2, 'SGNC', 'KNNH' ] ]
+MDV
+[ [ 'MDV', 3, 'BQMKND', 'DF' ], [ 'MDV', 1, 75, 339, 'TSR' ] ]
+MDV loop
+TSR
+[
+  [ 'TSR', 2, 'VMTGTG', 'CGJWC' ],
+  [ 'TSR', 1, -6, -111, 'DKMRGP' ],
+  [ 'TSR', 1, -75, -339, 'MDV' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+GQTPJ
+[
+  [ 'GQTPJ', 3, 'DDJBQ', 'SPGQK' ],
+  [ 'GQTPJ', 1, 133, 150, 'VMTGTG' ]
+]
+GQTPJ too deep
+GQTPJ loop
+GQTPJ [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+CGJWC loop
+CGJWC too deep
+CGJWC [ undefined, undefined ]
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC
+[
+  [ 'CGJWC', 3, 'VMTGTG', 'TSR' ],
+  [ 'CGJWC', 1, -133, -150, 'DDJBQ' ]
+]
+VMTGTG
+[
+  [ 'VMTGTG', 1, -133, -150, 'GQTPJ' ],
+  [ 'VMTGTG', 3, 'CGJWC', 'TSR' ]
+]
+VMTGTG too deep
+VMTGTG loop
+VMTGTG [ undefined, undefined ]
+CGJWC loop
+DDJBQ
+[ [ 'DDJBQ', 3, 'GQTPJ', 'SPGQK' ], [ 'DDJBQ', 1, 133, 150, 'CGJWC' ] ]
+DDJBQ too deep
+DDJBQ loop
+DDJBQ [ undefined, undefined ]
+CGJWC [ undefined, undefined ]
+DKMRGP
+[ [ 'DKMRGP', 1, 6, 111, 'TSR' ] ]
+DKMRGP loop
+DKMRGP [ undefined ]
+TSR loop
+TSR [ undefined, undefined, undefined ]
+MDV [ undefined, undefined ]
+BQMKND loop
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+HVT too deep
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB too deep
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT too deep
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+WRM
+[ [ 'WRM', 3, 'TCH', 'RFDCVP' ], [ 'WRM', 3, 'SSTDS', 'RFDCVP' ] ]
+WRM loop
+WRM too deep
+WRM [ undefined, undefined ]
+RFDCVP
+[ [ 'RFDCVP', 2, 'WRM', 'TCH' ], [ 'RFDCVP', 2, 'SSTDS', 'WRM' ] ]
+RFDCVP too deep
+RFDCVP too deep
+RFDCVP [ undefined, undefined ]
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH
+[ [ 'KNNH', 3, 'GSQHHT', 'HVT' ], [ 'KNNH', 3, 'SGNC', 'BQMKND' ] ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+PRQTB
+[ [ 'PRQTB', 2, 'CQ', 'VTH' ], [ 'PRQTB', 1, 85, -61, 'TQSHHB' ] ]
+PRQTB too deep
+PRQTB loop
+PRQTB [ undefined, undefined ]
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+HVT loop
+HVT [ undefined, undefined ]
+GSQHHT [ undefined, undefined ]
+HVT
+[ [ 'HVT', 2, 'KNNH', 'GSQHHT' ], [ 'HVT', 2, 'TQSHHB', 'GSQHHT' ] ]
+HVT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+PRQTB
+[ [ 'PRQTB', 2, 'CQ', 'VTH' ], [ 'PRQTB', 1, 85, -61, 'TQSHHB' ] ]
+PRQTB too deep
+PRQTB loop
+PRQTB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+GSQHHT loop
+GSQHHT [ undefined, undefined ]
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+GSQHHT
+[ [ 'GSQHHT', 3, 'KNNH', 'HVT' ], [ 'GSQHHT', 3, 'TQSHHB', 'HVT' ] ]
+GSQHHT loop
+TQSHHB
+[ [ 'TQSHHB', 1, -85, 61, 'PRQTB' ], [ 'TQSHHB', 3, 'GSQHHT', 'HVT' ] ]
+TQSHHB too deep
+TQSHHB loop
+TQSHHB [ undefined, undefined ]
+GSQHHT loop
+GSQHHT [ undefined, undefined ]
+HVT [ undefined, undefined ]
+SGNC
+[ [ 'SGNC', 3, 'KNNH', 'BQMKND' ], [ 'SGNC', 1, 126, 66, 'MSHC' ] ]
+SGNC loop
+MSHC
+[ [ 'MSHC', 1, -126, -66, 'TCH' ], [ 'MSHC', 1, -126, -66, 'SGNC' ] ]
+TCH
+[ [ 'TCH', 3, 'WRM', 'RFDCVP' ], [ 'TCH', 1, 126, 66, 'MSHC' ] ]
+TCH too deep
+TCH loop
+TCH [ undefined, undefined ]
+MSHC loop
+MSHC [ undefined, undefined ]
+SGNC [ undefined, undefined ]
+KNNH loop
+KNNH [ undefined, undefined ]
+BQMKND [ undefined, undefined ]
+DF loop
+DF [ undefined, undefined, undefined ]
+NN [ undefined, undefined ]
+CF [ undefined, undefined ]
+DWPWBJ loop
+DWPWBJ [ undefined, undefined ]
+X [ undefined ]
+Answer 2: undefined
